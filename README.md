@@ -32,7 +32,7 @@ Text-to-Voice/
 ```
 
 ## 🚀 Image
- ![Customer Cluster]()
+ ![Customer Cluster](https://github.com/Pankajdixit11/Text-To-Speech-Converter/blob/24623bbe0750e8529d9d579da5acf1072484f840/Text-To-Speech-Converter.png)
 
 
 ## How to Run Locally
