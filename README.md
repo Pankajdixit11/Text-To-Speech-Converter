@@ -2,10 +2,6 @@
 
 A clean, lightweight, and responsive web application built with **HTML5, CSS3, and Vanilla JavaScript** that converts written text into spoken words. It utilizes the browser's native Web Speech API to provide high-quality text-to-speech functionality without the need for external libraries or backend servers.
 
-## 🚀 Live Demo
-
-[Add your deployed link here once you publish it, e.g., https://your-text-to-speech.netlify.app]
-
 ## ✨ Features
 
 - **Text-to-Speech Conversion:** Converts any user-inputted text into audio speech.
